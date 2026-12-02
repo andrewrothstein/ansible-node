@@ -1,6 +1,6 @@
 ---
 # defaults file for node
-node_ver: 26.13.1
+node_ver: 26.14.0
 node_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -8057,6 +8057,24 @@ node_checksums:
     linux-x64: sha256:b294a556e639d64338823920e5866c21c02741742d2e1529ee1a225c1ec9252a
     # https://nodejs.org/dist/v22.23.2/node-v22.23.2-win-x64.zip
     win-x64: sha256:1177b4137ba5adaa56354ae40f1080c7450e8ae09cecb47da459d1c52ac99f97
+  # https://nodejs.org/dist/v22.23.3/SHASUMS256.txt
+  '22.23.3':
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-aix-ppc64.tar.gz
+    aix-ppc64: sha256:b85dc5f0d7a9be8038c4e73450d9125b241c792ec7ec495229345f86d1e3f6fa
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-darwin-x64.tar.gz
+    darwin-x64: sha256:8a677b0219178efd6eb0e475457c4afb452b521a92f6e67845a73bd85727f2a8
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:23b25245dcfb9af7262f8ff142e9e2e0af025368117329e7a7458a51e5922f53
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-linux-arm64.tar.gz
+    linux-arm64: sha256:5ced2d48d1d7198739b7f86804de0171aefb6823b684b12341d3321afc3cb0b2
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:236712ddef73f56c0e0590a2c49f69c8393a2c2d82c3d62c7c165605b472b38d
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-linux-s390x.tar.gz
+    linux-s390x: sha256:51f64794f5f61bdfc80aa186c8273021473997605cf90ed31ed148bee650a554
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-linux-x64.tar.gz
+    linux-x64: sha256:1084aa36196bba4c3a5e69a1ee388a6e4ff729dad09445fbcd434b28fe3c24af
+    # https://nodejs.org/dist/v22.23.3/node-v22.23.3-win-x64.zip
+    win-x64: sha256:2b0ff57b049cda1bbcea2240eec20467018713c1efe1f7360c2681859b90ed71
   # https://nodejs.org/dist/v22.23.4/SHASUMS256.txt
   '22.23.4':
     # https://nodejs.org/dist/v22.23.4/node-v22.23.4-aix-ppc64.tar.gz
@@ -8947,6 +8965,24 @@ node_checksums:
     linux-x64: sha256:061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2
     # https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip
     win-x64: sha256:e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f
+  # https://nodejs.org/dist/v24.23.0/SHASUMS256.txt
+  '24.23.0':
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-aix-ppc64.tar.gz
+    aix-ppc64: sha256:55f66756c1bc0ab3c515f51c90d315c934b767a41bebce88caaa9dcacb8e976a
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz
+    darwin-x64: sha256:fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz
+    linux-arm64: sha256:bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:68b988713e82647db13cfd151554c4750839746a5bba48c52371051e0c358d8b
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-s390x.tar.gz
+    linux-s390x: sha256:76cce1c97eef36d90c92d108a99fc298731f61230912f6fe1320f9a585b894b6
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz
+    linux-x64: sha256:87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a
+    # https://nodejs.org/dist/v24.23.0/node-v24.23.0-win-x64.zip
+    win-x64: sha256:7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772
   # https://nodejs.org/dist/v25.0.0/SHASUMS256.txt
   '25.0.0':
     # https://nodejs.org/dist/v25.0.0/node-v25.0.0-aix-ppc64.tar.gz
@@ -9577,3 +9613,21 @@ node_checksums:
     linux-x64: sha256:518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778
     # https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip
     win-x64: sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7
+  # https://nodejs.org/dist/v26.14.0/SHASUMS256.txt
+  '26.14.0':
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-aix-ppc64.tar.gz
+    aix-ppc64: sha256:f0d42f0134327a6c82e9480baa6d49338d5e9c147e4a8e1401e426fcff4b6f01
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz
+    darwin-x64: sha256:beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz
+    linux-arm64: sha256:206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:d8a0b718e1fed995d7d66c5c0e468af9bec83cbfa03ad65892428d70b37671e9
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-s390x.tar.gz
+    linux-s390x: sha256:d15449aeae6a805e535991bce7a833dce77b19a718a2f049626ea44aba790b70
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz
+    linux-x64: sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c
+    # https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip
+    win-x64: sha256:3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c

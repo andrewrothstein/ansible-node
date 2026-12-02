@@ -46,4 +46,4 @@ dl_ver() {
     dl $ver $lchecksums win x64 zip
 }
 
-dl_ver ${1:-26.13.1}
+dl_ver ${1:-26.14.0}
