@@ -1,6 +1,6 @@
 ---
 # defaults file for node
-node_ver: 26.14.0
+node_ver: 26.15.0
 node_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -9631,3 +9631,21 @@ node_checksums:
     linux-x64: sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c
     # https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip
     win-x64: sha256:3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c
+  # https://nodejs.org/dist/v26.15.0/SHASUMS256.txt
+  '26.15.0':
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-aix-ppc64.tar.gz
+    aix-ppc64: sha256:2d4e06921febd1ee1356af7a6bfb2a56b25a18a648a89d6041e6dfbe27380cca
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz
+    darwin-x64: sha256:4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.gz
+    linux-arm64: sha256:7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:d7df208f1d43a279cbce9eaa9e63b2a579456402ef27f8088b64d872d5d040bc
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.gz
+    linux-s390x: sha256:182ba871b1346fcfddd43f0961135464c6694863669d876f7e846325616cb2c4
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz
+    linux-x64: sha256:a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0
+    # https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip
+    win-x64: sha256:879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53
