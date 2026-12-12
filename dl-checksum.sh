@@ -46,4 +46,6 @@ dl_ver() {
     dl $ver $lchecksums win x64 zip
 }
 
-dl_ver ${1:-26.14.0}
+for v in "${@:-26.15.0}"; do
+    dl_ver "$v"
+done
