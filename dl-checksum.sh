@@ -34,18 +34,18 @@ dl_ver() {
     curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$rchecksums"
 
 
-    printf "  # %s\n" $rchecksums
-    printf "  '%s':\n" $ver
-    dl $ver $lchecksums aix ppc64 tar.gz
-    dl $ver $lchecksums darwin x64 tar.gz
-    dl $ver $lchecksums darwin arm64 tar.gz
-    dl $ver $lchecksums linux arm64 tar.gz
-    dl $ver $lchecksums linux ppc64le tar.gz
-    dl $ver $lchecksums linux s390x tar.gz
-    dl $ver $lchecksums linux x64 tar.gz
-    dl $ver $lchecksums win x64 zip
+    printf "  # %s\n" "$rchecksums"
+    printf "  '%s':\n" "$ver"
+    dl "$ver" "$lchecksums" aix ppc64 tar.gz
+    dl "$ver" "$lchecksums" darwin x64 tar.gz
+    dl "$ver" "$lchecksums" darwin arm64 tar.gz
+    dl "$ver" "$lchecksums" linux arm64 tar.gz
+    dl "$ver" "$lchecksums" linux ppc64le tar.gz
+    dl "$ver" "$lchecksums" linux s390x tar.gz
+    dl "$ver" "$lchecksums" linux x64 tar.gz
+    dl "$ver" "$lchecksums" win x64 zip
 }
 
-for v in "${@:-26.15.0}"; do
+for v in "${@:-26.15.1}"; do
     dl_ver "$v"
 done
